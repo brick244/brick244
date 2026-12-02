@@ -1,5 +1,5 @@
 ### Hi there, I'm brick244 👋
-(https://shields.io/badge/License-GPLv3-blue.svg)
+![License: GPL v3](https://shields.io/badge/License-GPLv3-blue.svg)
 ![C++20](https://shields.io/badge/C%2B%2B-20-00599C?logo=c%2B%2B&logoColor=white)
 ![OpenGL](https://shields.io/badge/OpenGL-3.3%20Core-5586A4?logo=opengl&logoColor=white)
 ![CMake](https://shields.io/badge/CMake-3.20%2B-064F8C?logo=cmake&logoColor=white)
