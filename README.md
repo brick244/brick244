@@ -9,6 +9,11 @@ I'm a C++ developer focused on low-level programming, build tools, and real-time
 
 #### 🚀 Featured Project
 - **[openglforge-cpp](https://github.com/brick244/openglforge-cpp):** A lightweight, modular C++20 utility library and build-time asset toolkit for OpenGL 3.3 Core development, featuring RAII shader management and automatic build-time GLSL embedding.
+- #### 📌 Current Focus
+
+
+- Expanding `openglforge-cpp` with RAII wrappers for `VertexBuffer`, `IndexBuffer`, `VertexArray`, and `Texture2D`.
+- Exploring modern C++20 idioms for zero-cost abstractions in graphics engines.
 
 
 <!--
