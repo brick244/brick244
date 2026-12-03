@@ -6,7 +6,7 @@
 I'm a C++ developer focused on low-level programming, build tools, and real-time computer graphics.
 
 #### 🛠️ Tech Stack & Interests
-- **Languages:** C++20, C, GLSL
+- **Languages:** C++20, C, GLSL, raylib
 - **Graphics APIs:** OpenGL 3.3 Core
 - **Tools & Build Systems:** CMake, Git
 
