@@ -16,6 +16,7 @@ I'm a C++ developer focused on low-level programming, build tools, and real-time
 
 - Expanding `openglforge-cpp` with RAII wrappers for `VertexBuffer`, `IndexBuffer`, `VertexArray`, and `Texture2D`.
 - Exploring modern C++20 idioms for zero-cost abstractions in graphics engines.
+- Improve my OpenGL skills with **[LearnOpenGL]**(https://learnopengl.com)
 
 
 <!--
